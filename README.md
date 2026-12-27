@@ -137,6 +137,17 @@ Star the repo if you find it useful!
 
 ---
 
+## 💖 Support
+
+Thank you for exploring **Awesome Global Human Capital Management**! If you found this curated directory helpful, please consider:
+
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing updates via Pull Requests
+- 📢 **Sharing** it with your HR, People Ops, and engineering networks
+- ☕ **Buying a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
 ## ⚠️ Disclaimer
 
 This list is for informational purposes only. Pricing, free-tier/trial limits, revenue/valuation figures, and GitHub star counts are point-in-time estimates and may change. Always verify directly with the vendor or repository.
